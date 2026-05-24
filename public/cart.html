@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cart — ShopEasy</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+  <nav>
+    <a href="/" class="logo">ShopEasy</a>
+    <div class="nav-links">
+      <a href="/" class="nav-link">Products</a>
+      <a href="/orders" class="nav-link">My Orders</a>
+    </div>
+    <div class="nav-right">
+      <a href="/cart" class="cart-icon">🛒 <span id="cartCount">0</span></a>
+      <span id="welcomeUser"></span>
+      <button class="btn btn-small" id="logoutBtn">Logout</button>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h2 class="page-title">Your Cart</h2>
+    <div class="cart-layout">
+
+      <div id="cartItems">
+        <p class="loading">Loading cart...</p>
+      </div>
+
+      <div class="order-summary">
+        <h3>Order Summary</h3>
+        <div class="summary-row">
+          <span>Items</span>
+          <span id="summaryItems">0</span>
+        </div>
+        <div class="summary-row">
+          <span>Total</span>
+          <strong id="summaryTotal">$0.00</strong>
+        </div>
+        <button class="btn btn-full" id="checkoutBtn">Checkout</button>
+        <p class="form-message" id="checkoutMessage"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/cart.js"></script>
+</body>
+</html>

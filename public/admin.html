@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Admin — ShopEasy</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+  <nav>
+    <a href="/" class="logo">ShopEasy</a>
+    <div class="nav-links">
+      <a href="/" class="nav-link">Products</a>
+      <a href="/admin" class="nav-link">Admin</a>
+    </div>
+    <div class="nav-right">
+      <span id="welcomeUser"></span>
+      <button class="btn btn-small" id="logoutBtn">Logout</button>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h2 class="page-title">Admin Dashboard</h2>
+
+    <div class="admin-box">
+      <h3>Add New Product</h3>
+      <form id="addProductForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Name</label>
+            <input type="text" id="productName" placeholder="Product name" required />
+          </div>
+          <div class="form-group">
+            <label>Price ($)</label>
+            <input type="number" id="productPrice" placeholder="0.00" step="0.01" required />
+          </div>
+          <div class="form-group">
+            <label>Stock</label>
+            <input type="number" id="productStock" placeholder="0" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Category</label>
+            <select id="productCategory">
+              <option value="electronics">Electronics</option>
+              <option value="clothing">Clothing</option>
+              <option value="books">Books</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Image URL</label>
+            <input type="text" id="productImage" placeholder="https://..." />
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Description</label>
+          <textarea id="productDescription" rows="2" placeholder="Product description"></textarea>
+        </div>
+        <button type="submit" class="btn">Add Product</button>
+        <p class="form-message" id="productMessage"></p>
+      </form>
+    </div>
+
+    <div class="auth-tabs" style="margin: 2rem 0 1.5rem">
+      <button class="tab-btn active" id="productsTab">Products</button>
+      <button class="tab-btn" id="ordersTab">Orders</button>
+    </div>
+
+    <div id="adminProducts">
+      <p class="loading">Loading products...</p>
+    </div>
+
+    <div id="adminOrders" class="hidden">
+      <p class="loading">Loading orders...</p>
+    </div>
+
+  </div>
+
+  <script src="/js/admin.js"></script>
+</body>
+</html>

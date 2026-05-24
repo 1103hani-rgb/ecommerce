@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ShopEasy — Products</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+  <nav>
+    <a href="/" class="logo">ShopEasy</a>
+    <div class="nav-links">
+      <a href="/" class="nav-link">Products</a>
+      <a href="/orders" class="nav-link">My Orders</a>
+      <a href="/admin" class="nav-link" id="adminLink" style="display:none">Admin</a>
+    </div>
+    <div class="nav-right">
+      <a href="/cart" class="cart-icon">
+        🛒 <span id="cartCount">0</span>
+      </a>
+      <span id="welcomeUser"></span>
+      <button class="btn btn-small" id="logoutBtn" style="display:none">Logout</button>
+      <a href="/login" class="btn btn-small" id="loginBtn">Login</a>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <h1>Welcome to ShopEasy</h1>
+    <p>Discover amazing products at great prices.</p>
+  </div>
+
+  <div class="container">
+    <div class="filter-tabs" id="filterTabs">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="electronics">Electronics</button>
+      <button class="filter-btn" data-filter="clothing">Clothing</button>
+      <button class="filter-btn" data-filter="books">Books</button>
+      <button class="filter-btn" data-filter="other">Other</button>
+    </div>
+
+    <div id="productsGrid" class="products-grid">
+      <p class="loading">Loading products...</p>
+    </div>
+  </div>
+  <script src="/js/products.js"></script>
+</body>
+</html>
